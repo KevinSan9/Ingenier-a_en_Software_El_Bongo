@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: geocalc-plus
+Version: 0.1.0
+Summary: A simple Python package for basic geometric calculations.
+Author-email: Kevin Pachacama y equipo <tu_correo@ejemplo.com>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+
+# geocalc-plus
+
+`geocalc-plus` is a simple Python package for basic geometric calculations.
+
+## Features
+
+This package includes functions to compute:
+
+- Areas
+- Volumes
+- Perimeters
+
+## Installation
+
+Clone the repository and install it locally:
+
+```bash
+python -m pip install .
+
+from geo_calc import rectangle_area, circle_perimeter
+
+print(rectangle_area(10, 5))
+print(circle_perimeter(2))
