@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "geocalc_plus"
-version = "1.0"
+version = "0.2.0"
 description = "A simple Python package for calculating areas, volumes and perimeters."
-author = [
-  { name = "Kevin Santiago Pachacama Vallejo", email = "kevin.kspv14@gmail.com" }
+authors = [
+  { name = "Kevin S Pachacama Vallejo", email = "kevin.kspv14@gmail.com" }
 ]
 readme = "README.md"
 requires-python = ">=3.10"

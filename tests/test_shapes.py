@@ -5,9 +5,11 @@ from geo_calc import (
     rectangle_area,
     circle_area,
     triangle_area,
+    trapezoid_area,
     parallelepiped_volume,
     cone_volume,
     sphere_volume,
+    cylinder_volume,
     rectangle_perimeter,
     circle_perimeter,
     triangle_perimeter,
@@ -26,6 +28,10 @@ def test_triangle_area() -> None:
     assert triangle_area(10, 4) == 20
 
 
+def test_trapezoid_area() -> None:
+    assert trapezoid_area(10, 5, 4) == 30
+
+
 def test_parallelepiped_volume() -> None:
     assert parallelepiped_volume(2, 3, 4) == 24
 
@@ -36,6 +42,10 @@ def test_cone_volume() -> None:
 
 def test_sphere_volume() -> None:
     assert sphere_volume(1) == pytest.approx((4 / 3) * math.pi)
+
+
+def test_cylinder_volume() -> None:
+    assert cylinder_volume(1, 3) == pytest.approx(3 * math.pi)
 
 
 def test_rectangle_perimeter() -> None:

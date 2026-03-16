@@ -1,31 +1,46 @@
 Metadata-Version: 2.4
-Name: geocalc-plus
-Version: 0.1.0
-Summary: A simple Python package for basic geometric calculations.
-Author-email: Kevin Pachacama y equipo <tu_correo@ejemplo.com>
+Name: geocalc_plus
+Version: 0.2.0
+Summary: A simple Python package for calculating areas, volumes and perimeters.
+Author-email: Kevin S Pachacama Vallejo <kevin.kspv14@gmail.com>
 Requires-Python: >=3.10
 Description-Content-Type: text/markdown
 
 # geocalc-plus
 
-`geocalc-plus` is a simple Python package for basic geometric calculations.
+Geocalc Plus is a small Python package for basic geometric calculations made for the final project of the El_Bongo software engineering course.
 
-## Features
+The project includes functions to calculate areas, volumes and perimeters (new module added) of
+simple geometric figures.
 
-This package includes functions to compute:
+## Included functions
 
-- Areas
-- Volumes
-- Perimeters
+The package currently includes:
 
-## Installation
+- Area of rectangle
+- Area of circle
+- Area of triangle
+- Volume of parallelepiped
+- Volume of cone
+- Volume of sphere
+- Perimeter of rectangle
+- Perimeter of circle
+- Perimeter of triangle
 
-Clone the repository and install it locally:
+Some perimeter functions also include simple input validation for invalid
+values like negative radii.
 
-```bash
-python -m pip install .
+## Project structure
 
-from geo_calc import rectangle_area, circle_perimeter
-
-print(rectangle_area(10, 5))
-print(circle_perimeter(2))
+geocalc-plus/
+├── pyproject.toml
+├── README.md
+├── src/
+│   └── geo_calc/
+│       ├── __init__.py
+│       ├── areas.py
+│       ├── volumes.py
+│       └── perimeters.py
+└── tests/
+    ├── __init__.py
+    └── test_shapes.py

@@ -14,3 +14,8 @@ def cone_volume(radius: float, height: float) -> float:
 def sphere_volume(radius: float) -> float:
     """Return the volume of a sphere."""
     return (4 / 3) * math.pi * radius**3
+
+
+def cylinder_volume(radius: float, height: float) -> float:
+    """Return the volume of a cylinder."""
+    return math.pi * radius**2 * height
